@@ -18,7 +18,7 @@ export default function Home() {
       <main>
         <section className="mx-auto max-w-4xl px-6 pb-16 pt-20 text-center sm:pb-20 sm:pt-24">
           <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-teal-900/10 bg-teal-50 px-3.5 py-1.5 text-xs font-medium text-teal-800"><span className="size-1.5 rounded-full bg-teal-600" />A little less uploading. A lot more privacy.</div>
-          <h1 className="text-4xl font-semibold leading-[1.12] tracking-[-0.045em] text-stone-800 sm:text-6xl">Your files never leave<br className="hidden sm:block" /> <span className="text-teal-800">your compter</span></h1>
+          <h1 className="text-4xl font-semibold leading-[1.12] tracking-[-0.045em] text-stone-800 sm:text-6xl">Your files never leave<br className="hidden sm:block" /> <span className="text-teal-800">your computer</span></h1>
           <p className="mx-auto mt-6 max-w-lg text-base leading-7 text-stone-500">Everyday PDF tools, without the upload. A free toolbox that will work right in your browser, keeping your documents yours.</p>
           <div className="mt-7 flex flex-wrap justify-center gap-2 text-xs text-stone-600">
             {["No uploads", "No sign-up", "Free"].map((point) => (

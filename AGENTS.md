@@ -17,3 +17,22 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 <!-- END:nextjs-agent-upgrade -->
 
 When checking the production build locally in this sandbox, use `npm run build:webpack`.
+
+## About NoUploadPDF
+
+NoUploadPDF provides PDF tools that run entirely in the browser. Files are never uploaded.
+
+## Project layout
+
+- Pages live in `src/app`.
+- The tool registry lives in `src/lib/tools.ts`.
+
+## Checks
+
+- `npm run lint`
+- `npm run typecheck`
+- `npm run build:webpack`
+
+## Code style
+
+Keep new code lines under about 120 characters. Do not reformat existing files.

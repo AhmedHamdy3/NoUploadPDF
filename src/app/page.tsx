@@ -29,6 +29,19 @@ export default function Home() {
           </div>
           <a href="#tools" className="mt-8 inline-flex items-center gap-3 rounded-xl bg-teal-800 px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-teal-900 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-800">Explore the toolbox <ArrowDown size={16} aria-hidden="true" /></a>
         </section>
+        <section aria-labelledby="how-it-works-heading" className="mx-auto max-w-6xl px-6 pb-16 sm:pb-20">
+          <div className="rounded-2xl border border-stone-200 bg-white/70 px-5 py-5 sm:flex sm:items-center sm:gap-8 sm:px-6">
+            <h2 id="how-it-works-heading" className="shrink-0 text-[10px] font-semibold uppercase tracking-[0.18em] text-teal-800">How it works</h2>
+            <ol className="mt-4 grid flex-1 gap-4 sm:mt-0 sm:grid-cols-3 sm:gap-6">
+              {["Choose a PDF", "Your browser does the work", "Download the result"].map((step, index) => (
+                <li key={step} className="flex items-center gap-3 text-sm font-medium text-stone-700">
+                  <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-teal-50 text-xs font-semibold text-teal-800" aria-hidden="true">{index + 1}</span>
+                  <span>{step}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
         <section id="tools" aria-labelledby="tools-heading" className="mx-auto max-w-6xl scroll-mt-8 px-6 pb-16">
           <div className="mb-7 flex flex-wrap items-end justify-between gap-3">
             <div><p className="mb-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-teal-800">The toolbox</p><h2 id="tools-heading" className="text-2xl font-semibold tracking-tight text-stone-800">Small tools. Big possibilities.</h2></div>

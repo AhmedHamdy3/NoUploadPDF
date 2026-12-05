@@ -33,7 +33,7 @@ export default function Home() {
           <div className="rounded-2xl border border-stone-200 bg-white/70 px-5 py-5 sm:flex sm:items-center sm:gap-8 sm:px-6">
             <h2 id="how-it-works-heading" className="shrink-0 text-[10px] font-semibold uppercase tracking-[0.18em] text-teal-800">How it works</h2>
             <ol className="mt-4 grid flex-1 gap-4 sm:mt-0 sm:grid-cols-3 sm:gap-6">
-              {["Choose a PDF", "Your browser does the work", "Download the result"].map((step, index) => (
+              {["Choose a PDF", "Your browser does the work", "Download the finished file"].map((step, index) => (
                 <li key={step} className="flex items-center gap-3 text-sm font-medium text-stone-700">
                   <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-teal-50 text-xs font-semibold text-teal-800" aria-hidden="true">{index + 1}</span>
                   <span>{step}</span>

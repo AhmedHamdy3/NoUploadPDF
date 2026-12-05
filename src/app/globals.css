@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  background: #fafaf7;
+  color: #292524;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body { margin: 0; }
+::selection { background: #ccfbf1; color: #134e4a; }
